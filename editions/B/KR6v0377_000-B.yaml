@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6v0377/b/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 洛陽伽藍記校注
+  edition:
+    short: b
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/B/B12/B12n0078.xml
+    old_id: B12n0078
+hash: sha256:0499463ca567e47ff08b556f181b3c7c36bb1406518dc7947e1bc1ac9d4170f9
