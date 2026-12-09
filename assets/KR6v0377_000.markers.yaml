@@ -9,12 +9,6 @@ markers:
   - {type: line-break, offset: 0, content: '', id: KR6v0377_B_000-0285a04, ed: B, 'n': 0285a04}
   - {type: line-break, offset: 0, content: '', id: KR6v0377_B_000-0285a05, ed: B, 'n': 0285a05}
   - {type: line-break, offset: 0, content: '', id: KR6v0377_B_000-0285a06, ed: B, 'n': 0285a06}
-  - {type: variant, offset: 357, length: 201, content: 歷史告訴我們，當人民受到階級壓迫或民族壓迫還反抗無力之時，往往會產生對美好的來世生活的憧憬。宗教就利用其對美好的來世生活這一幻想來安慰他們，麻醉他們，使他們能夠忍受在現實中遭遇到的一切痛苦。而在剝削階級或壓迫民族的統治者中就利用宗教馴服人民的這一精神武器，作為緩和階級矛盾或民族矛盾以鞏固其統治權力的一種有效工具。又在宗教本身也必須依靠統治者的力量來達到它推行教義和牟取僧侶特權的目的，正如晉釋道安說的：「不依國主，則法事難舉。」, 補編: ''}
-  - {type: variant, offset: 558, length: 56, content: 我想這就是南北朝時代何以成為我國歷史上宗教狂熱時代的一個大原因。王昶在金石萃編總論北朝造像諸碑時早已接觸到了這一點。, 補編: ''}
-  - {type: variant, offset: 705, length: 1, content: 已, 補編: 巳}
-  - {type: variant, offset: 716, length: 1, content: 已, 補編: 巳}
-  - {type: variant, offset: 720, length: 1, content: 已, 補編: 巳}
-  - {type: variant, offset: 10451, length: 24, content: 難怪他也參加北魏統治階級鎮壓人民起義的血腥屠殺。又, 補編: 又怪他}
   body: []
   back: []
-hash: sha256:4c6fa006a489b55ff544d49d47cc5feb35ba1bed1cb49407d4fad505f4391afd
+hash: sha256:033a202133811b6069ed3635aa45b0cfadeaeeff3490395cef7a831f021fe116
