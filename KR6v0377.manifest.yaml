@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6v0377/v1
 canonical_location: https://kanripo.org/bkk/KR6v0377/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
 metadata:
   title: 洛陽伽藍記校注
   identifiers:
@@ -18,311 +18,748 @@ metadata:
   edition:
     short: bkk
 editions:
-- {short: 補編, label: 補編, source_xml_id: wit.orig}
+- short: 補編
+  label: 補編
+  source_xml_id: wit.orig
 assets:
   parts:
   - {seq: 0, filename: KR6v0377_000.yaml, hash: 'sha256:0499463ca567e47ff08b556f181b3c7c36bb1406518dc7947e1bc1ac9d4170f9'}
-  - {seq: 2, filename: KR6v0377_002.yaml, hash: 'sha256:9b94045c42f6af1de4b854d06f79034f1f21055f891f38fbbbf13e02df7eba45'}
-  - {seq: 3, filename: KR6v0377_003.yaml, hash: 'sha256:bfe92aca00684542c5e6ba2d3a2e92244bafbdcdf757a08dbbf548fd3b848683'}
-  - {seq: 4, filename: KR6v0377_004.yaml, hash: 'sha256:9b4ba0774b46fd13ce8b5d238a3f43d916b7c37bc3389cad41e54f6995dd6423'}
-  - {seq: 5, filename: KR6v0377_005.yaml, hash: 'sha256:b37353a2afeb114c3f889fd5f9b185a63e10ed393b61642e7a2541518c909a06'}
-  - {seq: 6, filename: KR6v0377_006.yaml, hash: 'sha256:5acf7ddee269eebe64c7cb97136fa3ddd16ff7efebfbc9506a56eef6155163f9'}
-  - {seq: 7, filename: KR6v0377_007.yaml, hash: 'sha256:2537af26383bb8576ea42b891db5d739b5efb3f7203874e635334eeb1ad5443d'}
+  - {seq: 2, filename: KR6v0377_002.yaml, hash: 'sha256:0d9015ac0373e24044a31f8fdd92bb4130fa1ea7b8fab9900062116d5a53abba'}
+  - {seq: 3, filename: KR6v0377_003.yaml, hash: 'sha256:38f792bbfba8679455ddb1e6bbf1eefe9039f1e9e675df46989ba90a8b8c21a6'}
+  - {seq: 4, filename: KR6v0377_004.yaml, hash: 'sha256:0856a96f22627ffadb9e329654848ae4da7da1df5017a433e6cda3f6a3a89ead'}
+  - {seq: 5, filename: KR6v0377_005.yaml, hash: 'sha256:c0e46560a84778c16caf139032ab7aca5f55da4e58dd8e13df638ae0f2f42499'}
+  - {seq: 6, filename: KR6v0377_006.yaml, hash: 'sha256:faa823e005b84d6992b6722e848949dcada0ede4a5442b96691accd12f00ce44'}
+  - {seq: 7, filename: KR6v0377_007.yaml, hash: 'sha256:0e9f2dc1445e443f54a155e58d89d5a6a7dadfeab82ddbf1063f94e3fb4ee1f7'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6v0377_000.markers.yaml, hash: 'sha256:033a202133811b6069ed3635aa45b0cfadeaeeff3490395cef7a831f021fe116'}
-  - {seq: 2, role: markers, filename: assets/KR6v0377_002.markers.yaml, hash: 'sha256:deafd67a28eacd2017c1957f4be5dbf5bc69da892d4758fb41416f25973bb81b'}
-  - {seq: 3, role: markers, filename: assets/KR6v0377_003.markers.yaml, hash: 'sha256:5420d35f755565672a7ee2c958341fcf4c1a9863767ed8fea6aa666d270dbbcc'}
-  - {seq: 4, role: markers, filename: assets/KR6v0377_004.markers.yaml, hash: 'sha256:6e04018702558323e277ea64dbee2e3aa2b24f6e6ef626823072e2ae579cb7de'}
-  - {seq: 5, role: markers, filename: assets/KR6v0377_005.markers.yaml, hash: 'sha256:0e7efa69f82472d05834ae982cb6b804527862b13040d0701e12f8974894d613'}
-  - {seq: 6, role: markers, filename: assets/KR6v0377_006.markers.yaml, hash: 'sha256:9606e06fa68bddeef0251b3be089658dcfc60b8f40bad5a2be2984217534cff7'}
-  - {seq: 7, role: markers, filename: assets/KR6v0377_007.markers.yaml, hash: 'sha256:f081289ea3601d16b837e4f98546ba11224c9061f8c6a26ebe2c269a6226e919'}
+  - {seq: 2, role: markers, filename: assets/KR6v0377_002.markers.yaml, hash: 'sha256:977e9b4370cbf57dfbd3fe318f0f318a6052228fe71324db521b96ab457afba9'}
+  - {seq: 3, role: markers, filename: assets/KR6v0377_003.markers.yaml, hash: 'sha256:69eb17e377a0f8e6a016c9b782e104e05d194a66a78c1dbc93e573a8aa1156ca'}
+  - {seq: 4, role: markers, filename: assets/KR6v0377_004.markers.yaml, hash: 'sha256:fcbfdf72ac459f62b822a08f739c67105b9e39f133e47463f97225f38a9e5356'}
+  - {seq: 5, role: markers, filename: assets/KR6v0377_005.markers.yaml, hash: 'sha256:a07b16a5efe0ed0de689599d9af05a73a0f1faba392b9f90fe6073f21f75330c'}
+  - {seq: 6, role: markers, filename: assets/KR6v0377_006.markers.yaml, hash: 'sha256:63e33052d4f7b9aa5db8acaf2eadb025bac831990266263c19fb5c8ce59d0c5c'}
+  - {seq: 7, role: markers, filename: assets/KR6v0377_007.markers.yaml, hash: 'sha256:e0633ca41ac5bf0bb8848a8127dfacd97e5456592a89532230eb7fcb7e9c21ba'}
 table_of_contents:
-- ref: {seq: 2, marker_id: KR6v0377_B_1a-juan-start, span: [body, 0, 19324]}
+- ref:
+    seq: 2
+    marker_id: KR6v0377_B_1a-juan-start
+    span:
+    - body
+    - 0
+    - 19324
   label: 洛陽伽藍記校注
   type: juan
   level: 1
-- ref: {seq: 2, marker_id: KR6v0377_B_1a-mulu-1, span: [body, 3, 3]}
+- ref:
+    seq: 2
+    marker_id: KR6v0377_B_1a-mulu-1
+    span:
+    - body
+    - 3
+    - 3
   label: 序
   type: mulu
   level: 1
-- ref: {seq: 2, marker_id: KR6v0377_B_1a-mulu-2, span: [body, 4, 4]}
+- ref:
+    seq: 2
+    marker_id: KR6v0377_B_1a-mulu-2
+    span:
+    - body
+    - 4
+    - 4
   label: 一　洛陽伽藍記與北魏佛教
   type: mulu
   level: 2
-- ref: {seq: 2, marker_id: KR6v0377_B_1a-mulu-3, span: [body, 748, 748]}
+- ref:
+    seq: 2
+    marker_id: KR6v0377_B_1a-mulu-3
+    span:
+    - body
+    - 748
+    - 748
   label: 二　北魏建都平城時期的佛教
   type: mulu
   level: 2
-- ref: {seq: 2, marker_id: KR6v0377_B_1a-mulu-4, span: [body, 2839, 2839]}
+- ref:
+    seq: 2
+    marker_id: KR6v0377_B_1a-mulu-4
+    span:
+    - body
+    - 2839
+    - 2839
   label: 三　北魏遷都洛陽時期的佛教
   type: mulu
   level: 2
-- ref: {seq: 2, marker_id: KR6v0377_B_1a-mulu-5, span: [body, 5189, 5189]}
+- ref:
+    seq: 2
+    marker_id: KR6v0377_B_1a-mulu-5
+    span:
+    - body
+    - 5189
+    - 5189
   label: 四　楊衒之與洛陽伽藍記
   type: mulu
   level: 2
-- ref: {seq: 2, marker_id: KR6v0377_B_1a-mulu-6, span: [body, 7061, 7061]}
+- ref:
+    seq: 2
+    marker_id: KR6v0377_B_1a-mulu-6
+    span:
+    - body
+    - 7061
+    - 7061
   label: 五　洛陽伽藍記的評價（上）
   type: mulu
   level: 2
-- ref: {seq: 2, marker_id: KR6v0377_B_1a-mulu-7, span: [body, 8929, 8929]}
+- ref:
+    seq: 2
+    marker_id: KR6v0377_B_1a-mulu-7
+    span:
+    - body
+    - 8929
+    - 8929
   label: 六　洛陽伽藍記的評價（下）
   type: mulu
   level: 2
-- ref: {seq: 2, marker_id: KR6v0377_B_1a-mulu-8, span: [body, 13467, 13467]}
+- ref:
+    seq: 2
+    marker_id: KR6v0377_B_1a-mulu-8
+    span:
+    - body
+    - 13467
+    - 13467
   label: 例言
   type: mulu
   level: 1
-- ref: {seq: 2, marker_id: KR6v0377_B_1a-mulu-9, span: [body, 14952, 14952]}
+- ref:
+    seq: 2
+    marker_id: KR6v0377_B_1a-mulu-9
+    span:
+    - body
+    - 14952
+    - 14952
   label: 原序
   type: mulu
   level: 1
-- ref: {seq: 2, marker_id: KR6v0377_B_1a-mulu-10, span: [body, 18526, 18526]}
+- ref:
+    seq: 2
+    marker_id: KR6v0377_B_1a-mulu-10
+    span:
+    - body
+    - 18526
+    - 18526
   label: 目錄
   type: mulu
   level: 1
-- ref: {seq: 2, marker_id: KR6v0377_B_1a-mulu-11, span: [body, 19091, 19091]}
+- ref:
+    seq: 2
+    marker_id: KR6v0377_B_1a-mulu-11
+    span:
+    - body
+    - 19091
+    - 19091
   label: 漢魏叢書本目錄
   type: mulu
   level: 1
-- ref: {seq: 3, marker_id: KR6v0377_B_1b-juan-start, span: [body, 0, 14831]}
+- ref:
+    seq: 3
+    marker_id: KR6v0377_B_1b-juan-start
+    span:
+    - body
+    - 0
+    - 14831
   label: 洛陽伽藍記校注卷第一
   type: juan
   level: 1
-- ref: {seq: 3, marker_id: KR6v0377_B_1b-mulu-1, span: [body, 15, 15]}
+- ref:
+    seq: 3
+    marker_id: KR6v0377_B_1b-mulu-1
+    span:
+    - body
+    - 15
+    - 15
   label: 城內
   type: mulu
   level: 1
-- ref: {seq: 3, marker_id: KR6v0377_B_1b-mulu-2, span: [body, 66, 66]}
+- ref:
+    seq: 3
+    marker_id: KR6v0377_B_1b-mulu-2
+    span:
+    - body
+    - 66
+    - 66
   label: 永寧寺
   type: mulu
   level: 2
-- ref: {seq: 3, marker_id: KR6v0377_B_1b-mulu-3, span: [body, 8858, 8858]}
+- ref:
+    seq: 3
+    marker_id: KR6v0377_B_1b-mulu-3
+    span:
+    - body
+    - 8858
+    - 8858
   label: 建中寺
   type: mulu
   level: 2
-- ref: {seq: 3, marker_id: KR6v0377_B_1b-mulu-4, span: [body, 9589, 9589]}
+- ref:
+    seq: 3
+    marker_id: KR6v0377_B_1b-mulu-4
+    span:
+    - body
+    - 9589
+    - 9589
   label: 長秋寺
   type: mulu
   level: 2
-- ref: {seq: 3, marker_id: KR6v0377_B_1b-mulu-5, span: [body, 9863, 9863]}
+- ref:
+    seq: 3
+    marker_id: KR6v0377_B_1b-mulu-5
+    span:
+    - body
+    - 9863
+    - 9863
   label: 瑤光寺
   type: mulu
   level: 2
-- ref: {seq: 3, marker_id: KR6v0377_B_1b-mulu-6, span: [body, 10739, 10739]}
+- ref:
+    seq: 3
+    marker_id: KR6v0377_B_1b-mulu-6
+    span:
+    - body
+    - 10739
+    - 10739
   label: 景樂寺
   type: mulu
   level: 2
-- ref: {seq: 3, marker_id: KR6v0377_B_1b-mulu-7, span: [body, 11430, 11430]}
+- ref:
+    seq: 3
+    marker_id: KR6v0377_B_1b-mulu-7
+    span:
+    - body
+    - 11430
+    - 11430
   label: 昭儀尼寺
   type: mulu
   level: 2
-- ref: {seq: 3, marker_id: KR6v0377_B_1b-mulu-8, span: [body, 12589, 12589]}
+- ref:
+    seq: 3
+    marker_id: KR6v0377_B_1b-mulu-8
+    span:
+    - body
+    - 12589
+    - 12589
   label: 胡統寺
   type: mulu
   level: 2
-- ref: {seq: 3, marker_id: KR6v0377_B_1b-mulu-9, span: [body, 12705, 12705]}
+- ref:
+    seq: 3
+    marker_id: KR6v0377_B_1b-mulu-9
+    span:
+    - body
+    - 12705
+    - 12705
   label: 修梵寺
   type: mulu
   level: 2
-- ref: {seq: 3, marker_id: KR6v0377_B_1b-mulu-10, span: [body, 13285, 13285]}
+- ref:
+    seq: 3
+    marker_id: KR6v0377_B_1b-mulu-10
+    span:
+    - body
+    - 13285
+    - 13285
   label: 景林寺
   type: mulu
   level: 2
-- ref: {seq: 3, marker_id: KR6v0377_B_1b-mulu-11, span: [body, 13658, 13658]}
+- ref:
+    seq: 3
+    marker_id: KR6v0377_B_1b-mulu-11
+    span:
+    - body
+    - 13658
+    - 13658
   label: 建春門
   type: mulu
   level: 2
-- ref: {seq: 4, marker_id: KR6v0377_B_002-juan-start, span: [body, 0, 15494]}
+- ref:
+    seq: 4
+    marker_id: KR6v0377_B_002-juan-start
+    span:
+    - body
+    - 0
+    - 15494
   label: 洛陽伽藍記校注卷第二
   type: juan
   level: 1
-- ref: {seq: 4, marker_id: KR6v0377_B_002-mulu-1, span: [body, 14, 14]}
+- ref:
+    seq: 4
+    marker_id: KR6v0377_B_002-mulu-1
+    span:
+    - body
+    - 14
+    - 14
   label: 城東
   type: mulu
   level: 1
-- ref: {seq: 4, marker_id: KR6v0377_B_002-mulu-2, span: [body, 16, 16]}
+- ref:
+    seq: 4
+    marker_id: KR6v0377_B_002-mulu-2
+    span:
+    - body
+    - 16
+    - 16
   label: 明懸尼寺
   type: mulu
   level: 2
-- ref: {seq: 4, marker_id: KR6v0377_B_002-mulu-3, span: [body, 384, 384]}
+- ref:
+    seq: 4
+    marker_id: KR6v0377_B_002-mulu-3
+    span:
+    - body
+    - 384
+    - 384
   label: 龍華寺
   type: mulu
   level: 2
-- ref: {seq: 4, marker_id: KR6v0377_B_002-mulu-4, span: [body, 1285, 1285]}
+- ref:
+    seq: 4
+    marker_id: KR6v0377_B_002-mulu-4
+    span:
+    - body
+    - 1285
+    - 1285
   label: 瓔珞寺
   type: mulu
   level: 2
-- ref: {seq: 4, marker_id: KR6v0377_B_002-mulu-5, span: [body, 1455, 1455]}
+- ref:
+    seq: 4
+    marker_id: KR6v0377_B_002-mulu-5
+    span:
+    - body
+    - 1455
+    - 1455
   label: 宗聖寺
   type: mulu
   level: 2
-- ref: {seq: 4, marker_id: KR6v0377_B_002-mulu-6, span: [body, 1601, 1601]}
+- ref:
+    seq: 4
+    marker_id: KR6v0377_B_002-mulu-6
+    span:
+    - body
+    - 1601
+    - 1601
   label: 崇真寺
   type: mulu
   level: 2
-- ref: {seq: 4, marker_id: KR6v0377_B_002-mulu-7, span: [body, 3667, 3667]}
+- ref:
+    seq: 4
+    marker_id: KR6v0377_B_002-mulu-7
+    span:
+    - body
+    - 3667
+    - 3667
   label: 魏昌尼寺
   type: mulu
   level: 2
-- ref: {seq: 4, marker_id: KR6v0377_B_002-mulu-8, span: [body, 3833, 3833]}
+- ref:
+    seq: 4
+    marker_id: KR6v0377_B_002-mulu-8
+    span:
+    - body
+    - 3833
+    - 3833
   label: 石橋南景興尼寺
   type: mulu
   level: 2
-- ref: {seq: 4, marker_id: KR6v0377_B_002-mulu-9, span: [body, 3931, 3931]}
+- ref:
+    seq: 4
+    marker_id: KR6v0377_B_002-mulu-9
+    span:
+    - body
+    - 3931
+    - 3931
   label: 建陽里
   type: mulu
   level: 2
-- ref: {seq: 4, marker_id: KR6v0377_B_002-mulu-10, span: [body, 5356, 5356]}
+- ref:
+    seq: 4
+    marker_id: KR6v0377_B_002-mulu-10
+    span:
+    - body
+    - 5356
+    - 5356
   label: 莊嚴寺
   type: mulu
   level: 2
-- ref: {seq: 4, marker_id: KR6v0377_B_002-mulu-11, span: [body, 5624, 5624]}
+- ref:
+    seq: 4
+    marker_id: KR6v0377_B_002-mulu-11
+    span:
+    - body
+    - 5624
+    - 5624
   label: 秦太上君寺
   type: mulu
   level: 2
-- ref: {seq: 4, marker_id: KR6v0377_B_002-mulu-12, span: [body, 7043, 7043]}
+- ref:
+    seq: 4
+    marker_id: KR6v0377_B_002-mulu-12
+    span:
+    - body
+    - 7043
+    - 7043
   label: 正始寺
   type: mulu
   level: 2
-- ref: {seq: 4, marker_id: KR6v0377_B_002-mulu-13, span: [body, 9525, 9525]}
+- ref:
+    seq: 4
+    marker_id: KR6v0377_B_002-mulu-13
+    span:
+    - body
+    - 9525
+    - 9525
   label: 平等寺
   type: mulu
   level: 2
-- ref: {seq: 4, marker_id: KR6v0377_B_002-mulu-14, span: [body, 12558, 12558]}
+- ref:
+    seq: 4
+    marker_id: KR6v0377_B_002-mulu-14
+    span:
+    - body
+    - 12558
+    - 12558
   label: 景寧寺
   type: mulu
   level: 2
-- ref: {seq: 5, marker_id: KR6v0377_B_003-juan-start, span: [body, 0, 11500]}
+- ref:
+    seq: 5
+    marker_id: KR6v0377_B_003-juan-start
+    span:
+    - body
+    - 0
+    - 11500
   label: 洛陽伽藍記校注卷第三
   type: juan
   level: 1
-- ref: {seq: 5, marker_id: KR6v0377_B_003-mulu-1, span: [body, 15, 15]}
+- ref:
+    seq: 5
+    marker_id: KR6v0377_B_003-mulu-1
+    span:
+    - body
+    - 15
+    - 15
   label: 城南
   type: mulu
   level: 1
-- ref: {seq: 5, marker_id: KR6v0377_B_003-mulu-2, span: [body, 17, 17]}
+- ref:
+    seq: 5
+    marker_id: KR6v0377_B_003-mulu-2
+    span:
+    - body
+    - 17
+    - 17
   label: 景明寺
   type: mulu
   level: 2
-- ref: {seq: 5, marker_id: KR6v0377_B_003-mulu-3, span: [body, 1467, 1467]}
+- ref:
+    seq: 5
+    marker_id: KR6v0377_B_003-mulu-3
+    span:
+    - body
+    - 1467
+    - 1467
   label: 大統寺
   type: mulu
   level: 2
-- ref: {seq: 5, marker_id: KR6v0377_B_003-mulu-4, span: [body, 3088, 3088]}
+- ref:
+    seq: 5
+    marker_id: KR6v0377_B_003-mulu-4
+    span:
+    - body
+    - 3088
+    - 3088
   label: 報德寺
   type: mulu
   level: 2
-- ref: {seq: 5, marker_id: KR6v0377_B_003-mulu-5, span: [body, 3934, 3934]}
+- ref:
+    seq: 5
+    marker_id: KR6v0377_B_003-mulu-5
+    span:
+    - body
+    - 3934
+    - 3934
   label: 龍華寺
   type: mulu
   level: 2
-- ref: {seq: 5, marker_id: KR6v0377_B_003-mulu-6, span: [body, 5684, 5684]}
+- ref:
+    seq: 5
+    marker_id: KR6v0377_B_003-mulu-6
+    span:
+    - body
+    - 5684
+    - 5684
   label: 宣陽門
   type: mulu
   level: 2
-- ref: {seq: 5, marker_id: KR6v0377_B_003-mulu-7, span: [body, 8345, 8345]}
+- ref:
+    seq: 5
+    marker_id: KR6v0377_B_003-mulu-7
+    span:
+    - body
+    - 8345
+    - 8345
   label: 菩提寺
   type: mulu
   level: 2
-- ref: {seq: 5, marker_id: KR6v0377_B_003-mulu-8, span: [body, 9659, 9659]}
+- ref:
+    seq: 5
+    marker_id: KR6v0377_B_003-mulu-8
+    span:
+    - body
+    - 9659
+    - 9659
   label: 高陽王寺
   type: mulu
   level: 2
-- ref: {seq: 5, marker_id: KR6v0377_B_003-mulu-9, span: [body, 11309, 11309]}
+- ref:
+    seq: 5
+    marker_id: KR6v0377_B_003-mulu-9
+    span:
+    - body
+    - 11309
+    - 11309
   label: 崇虛寺
   type: mulu
   level: 2
-- ref: {seq: 6, marker_id: KR6v0377_B_004-juan-start, span: [body, 0, 13199]}
+- ref:
+    seq: 6
+    marker_id: KR6v0377_B_004-juan-start
+    span:
+    - body
+    - 0
+    - 13199
   label: 洛陽伽藍記校注卷第四
   type: juan
   level: 1
-- ref: {seq: 6, marker_id: KR6v0377_B_004-mulu-1, span: [body, 14, 14]}
+- ref:
+    seq: 6
+    marker_id: KR6v0377_B_004-mulu-1
+    span:
+    - body
+    - 14
+    - 14
   label: 城西
   type: mulu
   level: 1
-- ref: {seq: 6, marker_id: KR6v0377_B_004-mulu-2, span: [body, 16, 16]}
+- ref:
+    seq: 6
+    marker_id: KR6v0377_B_004-mulu-2
+    span:
+    - body
+    - 16
+    - 16
   label: 沖覺寺
   type: mulu
   level: 2
-- ref: {seq: 6, marker_id: KR6v0377_B_004-mulu-3, span: [body, 714, 714]}
+- ref:
+    seq: 6
+    marker_id: KR6v0377_B_004-mulu-3
+    span:
+    - body
+    - 714
+    - 714
   label: 宣忠寺
   type: mulu
   level: 2
-- ref: {seq: 6, marker_id: KR6v0377_B_004-mulu-4, span: [body, 2030, 2030]}
+- ref:
+    seq: 6
+    marker_id: KR6v0377_B_004-mulu-4
+    span:
+    - body
+    - 2030
+    - 2030
   label: 王典御寺
   type: mulu
   level: 2
-- ref: {seq: 6, marker_id: KR6v0377_B_004-mulu-5, span: [body, 2224, 2224]}
+- ref:
+    seq: 6
+    marker_id: KR6v0377_B_004-mulu-5
+    span:
+    - body
+    - 2224
+    - 2224
   label: 白馬寺
   type: mulu
   level: 2
-- ref: {seq: 6, marker_id: KR6v0377_B_004-mulu-6, span: [body, 3114, 3114]}
+- ref:
+    seq: 6
+    marker_id: KR6v0377_B_004-mulu-6
+    span:
+    - body
+    - 3114
+    - 3114
   label: 寶光寺
   type: mulu
   level: 2
-- ref: {seq: 6, marker_id: KR6v0377_B_004-mulu-7, span: [body, 3538, 3538]}
+- ref:
+    seq: 6
+    marker_id: KR6v0377_B_004-mulu-7
+    span:
+    - body
+    - 3538
+    - 3538
   label: 法雲寺
   type: mulu
   level: 2
-- ref: {seq: 6, marker_id: KR6v0377_B_004-mulu-8, span: [body, 9730, 9730]}
+- ref:
+    seq: 6
+    marker_id: KR6v0377_B_004-mulu-8
+    span:
+    - body
+    - 9730
+    - 9730
   label: 追光寺
   type: mulu
   level: 2
-- ref: {seq: 6, marker_id: KR6v0377_B_004-mulu-9, span: [body, 10596, 10596]}
+- ref:
+    seq: 6
+    marker_id: KR6v0377_B_004-mulu-9
+    span:
+    - body
+    - 10596
+    - 10596
   label: 融覺寺
   type: mulu
   level: 2
-- ref: {seq: 6, marker_id: KR6v0377_B_004-mulu-10, span: [body, 10987, 10987]}
+- ref:
+    seq: 6
+    marker_id: KR6v0377_B_004-mulu-10
+    span:
+    - body
+    - 10987
+    - 10987
   label: 大覺寺
   type: mulu
   level: 2
-- ref: {seq: 6, marker_id: KR6v0377_B_004-mulu-11, span: [body, 11223, 11223]}
+- ref:
+    seq: 6
+    marker_id: KR6v0377_B_004-mulu-11
+    span:
+    - body
+    - 11223
+    - 11223
   label: 永明寺
   type: mulu
   level: 2
-- ref: {seq: 7, marker_id: KR6v0377_B_005-juan-start, span: [body, 0, 28037]}
+- ref:
+    seq: 7
+    marker_id: KR6v0377_B_005-juan-start
+    span:
+    - body
+    - 0
+    - 28037
   label: 洛陽伽藍記校注卷第五
   type: juan
   level: 1
-- ref: {seq: 7, marker_id: KR6v0377_B_005-mulu-1, span: [body, 15, 15]}
+- ref:
+    seq: 7
+    marker_id: KR6v0377_B_005-mulu-1
+    span:
+    - body
+    - 15
+    - 15
   label: 城北
   type: mulu
   level: 1
-- ref: {seq: 7, marker_id: KR6v0377_B_005-mulu-2, span: [body, 17, 17]}
+- ref:
+    seq: 7
+    marker_id: KR6v0377_B_005-mulu-2
+    span:
+    - body
+    - 17
+    - 17
   label: 禪虛寺
   type: mulu
   level: 2
-- ref: {seq: 7, marker_id: KR6v0377_B_005-mulu-3, span: [body, 290, 290]}
+- ref:
+    seq: 7
+    marker_id: KR6v0377_B_005-mulu-3
+    span:
+    - body
+    - 290
+    - 290
   label: 凝圓寺
   type: mulu
   level: 2
-- ref: {seq: 7, marker_id: KR6v0377_B_005-mulu-4, span: [body, 1682, 1682]}
+- ref:
+    seq: 7
+    marker_id: KR6v0377_B_005-mulu-4
+    span:
+    - body
+    - 1682
+    - 1682
   label: 聞義里
   type: mulu
   level: 2
-- ref: {seq: 7, marker_id: KR6v0377_B_005-mulu-5, span: [body, 11322, 11322]}
+- ref:
+    seq: 7
+    marker_id: KR6v0377_B_005-mulu-5
+    span:
+    - body
+    - 11322
+    - 11322
   label: 又
   type: mulu
   level: 2
-- ref: {seq: 7, marker_id: KR6v0377_B_005-mulu-6, span: [body, 11658, 11658]}
+- ref:
+    seq: 7
+    marker_id: KR6v0377_B_005-mulu-6
+    span:
+    - body
+    - 11658
+    - 11658
   label: 附編
   type: mulu
   level: 1
-- ref: {seq: 7, marker_id: KR6v0377_B_005-mulu-7, span: [body, 11658, 11658]}
+- ref:
+    seq: 7
+    marker_id: KR6v0377_B_005-mulu-7
+    span:
+    - body
+    - 11658
+    - 11658
   label: 一、佚文　楊衒之傳略
   type: mulu
   level: 2
-- ref: {seq: 7, marker_id: KR6v0377_B_005-mulu-8, span: [body, 13713, 13713]}
+- ref:
+    seq: 7
+    marker_id: KR6v0377_B_005-mulu-8
+    span:
+    - body
+    - 13713
+    - 13713
   label: 二、歷代著錄及序跋題識
   type: mulu
   level: 2
-- ref: {seq: 7, marker_id: KR6v0377_B_005-mulu-9, span: [body, 25244, 25244]}
+- ref:
+    seq: 7
+    marker_id: KR6v0377_B_005-mulu-9
+    span:
+    - body
+    - 25244
+    - 25244
   label: 三、北魏洛陽京城圖及圖說
   type: mulu
   level: 2
-- ref: {seq: 7, marker_id: KR6v0377_B_005-mulu-10, span: [body, 27613, 27613]}
+- ref:
+    seq: 7
+    marker_id: KR6v0377_B_005-mulu-10
+    span:
+    - body
+    - 27613
+    - 27613
   label: 四、年表
   type: mulu
   level: 2
-hash: sha256:d4587140a59551b0531861e56080ac9c4f216c8de927b84cb3dceaf1a206b7e1
+hash: sha256:9a9d419aa45e1966638f0c8a8b0cefe3c14f9aed7633c175580c384da997bb41
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:7d600940f94de503e3132521405fc8529094b42713edc85acf5913f3e12be769
